@@ -17,16 +17,16 @@ We have 3 choices here:
 * Add/Remove the second floor
 * Show the property at Day / Night
 
-![Start Menu](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture2.PNG)
+![Second Image Target](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture2.PNG)
 
 ###  **THIRD IMAGE TARGET: 3D PLAN OF THE HOUSE AND USE OF VIRTUAL BUTTONS**
 
-![Start Menu](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture4.PNG)
+![Third Image Target](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture4.PNG)
 
-![Start Menu](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture6.PNG)
+![Third Image Target](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture6.PNG)
 
 On the next screen we can see 2 semi-transparent navigation tools
 * One for x, y, z moves (left side of the screen)
 * One for rotation (right side of the screen)
 
-![Start Menu](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture12.PNG)
+![Third Image Target](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture12.PNG)
