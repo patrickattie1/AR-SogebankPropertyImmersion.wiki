@@ -6,8 +6,12 @@ A list of properties is displayed on the right side of the screen (note: only th
 
 ![Start Menu](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture1.PNG)
 
+
+
 ### **FIRST IMAGE TARGET: VIDEO AUGMENTATION**
 A video meant to represent the real estate agency owning the portfolio an presenting it.
+
+
 
 ###  **SECOND IMAGE TARGET: 3D PLAN OF THE HOUSE AND TOUCH NAVIGATION ON THE ANDROID DEVICE**
 
@@ -18,6 +22,8 @@ We have 3 choices here:
 * Show the property at Day / Night
 
 ![Second Image Target](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture2.PNG)
+
+
 
 ###  **THIRD IMAGE TARGET: 3D PLAN OF THE HOUSE AND USE OF VIRTUAL BUTTONS**
 
