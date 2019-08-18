@@ -1,5 +1,6 @@
 Those are photos of the running application (note that the photos are displayed from a tablet towards the camera of the desktop computer on which the application is running.
 
+
 ### **START MENU**
 
 A list of properties is displayed on the right side of the screen (note: only the first two properties are active)
@@ -8,8 +9,10 @@ A list of properties is displayed on the right side of the screen (note: only th
 
 
 
+
 ### **FIRST IMAGE TARGET: VIDEO AUGMENTATION**
 A video meant to represent the real estate agency owning the portfolio an presenting it.
+
 
 
 
@@ -22,6 +25,7 @@ We have 3 choices here:
 * Show the property at Day / Night
 
 ![Second Image Target](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture2.PNG)
+
 
 
 
