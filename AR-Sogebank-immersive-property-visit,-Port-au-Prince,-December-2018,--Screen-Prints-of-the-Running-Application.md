@@ -11,9 +11,12 @@ A video meant to represent the real estate agency owning the portfolio an presen
 
 ###  **SECOND IMAGE TARGET: 3D PLAN OF THE HOUSE AND USE OF VIRTUAL BUTTONS**
 
-We have 3 choices here: 
+We have 3 choices here:
 
-![Start Menu](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture2.PNG)
 * Add/Remove the roof
 * Add/Remove the second floor
 * Show the property at Day / Night
+
+![Start Menu](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture2.PNG)
+
+###  **THIRD IMAGE TARGET: 3D PLAN OF THE HOUSE AND USE OF VIRTUAL BUTTONS**
