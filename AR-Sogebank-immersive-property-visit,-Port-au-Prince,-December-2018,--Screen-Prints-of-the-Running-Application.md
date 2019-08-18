@@ -21,7 +21,7 @@ We have 3 choices here:
 
 ###  **THIRD IMAGE TARGET: 3D PLAN OF THE HOUSE AND USE OF VIRTUAL BUTTONS**
 On the screen we can see 2 semi-transparent navigation tools
-* One for x, y, z moves
-* One for rotation
+* One for x, y, z moves (left side of the screen)
+* One for rotation (right side of the screen)
 
 ![Start Menu](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture12.PNG)
