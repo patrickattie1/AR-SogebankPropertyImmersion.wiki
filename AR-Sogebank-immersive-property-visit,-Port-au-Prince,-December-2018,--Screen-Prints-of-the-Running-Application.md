@@ -13,7 +13,7 @@ A video meant to represent the real estate agency owning the portfolio an presen
 
 We have 3 choices here: 
 
-![Start Menu](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture1.PNG)
+![Start Menu](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture2.PNG)
 * Add/Remove the roof
 * Add/Remove the second floor
 * Show the property at Day / Night
