@@ -15,7 +15,7 @@ A video meant to represent the real estate agency owning the portfolio an presen
 
 ***
 
-###  **SECOND IMAGE TARGET: 3D PLAN OF THE HOUSE AND TOUCH NAVIGATION ON THE ANDROID DEVICE**
+###  **SECOND IMAGE TARGET: 3D PLAN OF THE HOUSE AND USE OF VIRTUAL BUTTONS**
 
 We have 3 choices here:
 
@@ -27,7 +27,7 @@ We have 3 choices here:
 
 ***
 
-###  **THIRD IMAGE TARGET: 3D PLAN OF THE HOUSE AND USE OF VIRTUAL BUTTONS**
+###  **THIRD IMAGE TARGET: IMMERSIVE NAVIGATION INSIDE THE 3D REPRESENTATION OF THE HOUSE**
 
 ![Third Image Target](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture4.PNG)
 
