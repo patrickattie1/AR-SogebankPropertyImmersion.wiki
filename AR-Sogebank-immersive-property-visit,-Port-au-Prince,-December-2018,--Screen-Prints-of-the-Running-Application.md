@@ -39,4 +39,4 @@ On the next screen print and video (hosted on Vimeo) we can see 2 semi-transpare
 
 ![Third Image Target](https://github.com/patrickattie1/AR-SogebankPropertyImmersion/blob/master/ScreenPrints/Capture12.PNG)
 
-## Click [here](https://vimeo.com/354513165) to see the video of the user using the navigation tools.
+## Click [here](https://vimeo.com/354513165) to see the video of the user using the navigation tools
