@@ -13,6 +13,8 @@ A list of properties is displayed on the right side of the screen (note: only th
 ### **FIRST IMAGE TARGET: VIDEO AUGMENTATION**
 A video meant to represent the real estate agency owning the portfolio an presenting it.
 
+Click [here](https://vimeo.com/manage/354521656) to run the video (on the Vimeo platform)
+
 ***
 
 ###  **SECOND IMAGE TARGET: 3D PLAN OF THE HOUSE AND USE OF VIRTUAL BUTTONS**
